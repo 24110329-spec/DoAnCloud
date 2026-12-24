@@ -1,0 +1,17 @@
+bench,p,run,total_s,compute_s,comm_s
+matmul_2048,1,median,0.265181,0.245674,0.019507
+matmul_2048,2,median,0.239868,0.126844,0.113024
+matmul_2048,3,median,0.212313,0.087793,0.124520
+matmul_2048,4,median,0.291894,0.066532,0.225362
+matmul_4096,1,median,1.915003,1.841647,0.073356
+matmul_4096,2,median,1.405379,0.941237,0.464142
+matmul_4096,3,median,1.150170,0.630000,0.520170
+matmul_4096,4,median,1.399202,0.477976,0.921226
+pi,1,median,17.052608,,
+pi,2,median,8.526207,,
+pi,3,median,5.706812,,
+pi,4,median,4.327689,,
+sim,1,median,9.779084,,
+sim,2,median,4.985953,,
+sim,3,median,3.329045,,
+sim,4,median,2.511179,,

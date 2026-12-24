@@ -1,0 +1,65 @@
+[14:10:08] Running matmul_2048 on p=1 node(s)...
+  [run 1] p=1 N=2048 checksum=512.053298 total=0.270763 compute=0.244938
+  [run 2] p=1 N=2048 checksum=512.053298 total=0.265181 compute=0.245949
+  [run 3] p=1 N=2048 checksum=512.053298 total=0.264507 compute=0.245674
+[14:10:10] Running matmul_2048 on p=2 node(s)...
+  [run 1] p=2 N=2048 checksum=512.053298 total=0.746942 compute=0.129679
+  [run 2] p=2 N=2048 checksum=512.053298 total=0.239868 compute=0.126844
+  [run 3] p=2 N=2048 checksum=512.053298 total=0.238854 compute=0.126455
+[14:10:14] Running matmul_2048 on p=3 node(s)...
+  [run 1] p=3 N=2048 checksum=512.053298 total=0.212416 compute=0.087793
+  [run 2] p=3 N=2048 checksum=512.053298 total=0.211082 compute=0.086773
+  [run 3] p=3 N=2048 checksum=512.053298 total=0.212313 compute=0.088609
+[14:10:18] Running matmul_2048 on p=4 node(s)...
+  [run 1] p=4 N=2048 checksum=512.053298 total=0.296220 compute=0.070615
+  [run 2] p=4 N=2048 checksum=512.053298 total=0.288733 compute=0.066532
+  [run 3] p=4 N=2048 checksum=512.053298 total=0.291894 compute=0.066022
+[14:10:22] Running matmul_4096 on p=1 node(s)...
+  [run 1] p=1 N=4096 checksum=1016.717055 total=1.914649 compute=1.840530
+  [run 2] p=1 N=4096 checksum=1016.717055 total=1.915003 compute=1.841647
+  [run 3] p=1 N=4096 checksum=1016.717055 total=1.920949 compute=1.847034
+[14:10:29] Running matmul_4096 on p=2 node(s)...
+  [run 1] p=2 N=4096 checksum=1016.717055 total=1.408426 compute=0.943496
+  [run 2] p=2 N=4096 checksum=1016.717055 total=1.405379 compute=0.941237
+  [run 3] p=2 N=4096 checksum=1016.717055 total=1.403786 compute=0.939939
+[14:10:36] Running matmul_4096 on p=3 node(s)...
+  [run 1] p=3 N=4096 checksum=1016.717055 total=1.144757 compute=0.626015
+  [run 2] p=3 N=4096 checksum=1016.717055 total=1.150993 compute=0.630982
+  [run 3] p=3 N=4096 checksum=1016.717055 total=1.150170 compute=0.630000
+[14:10:42] Running matmul_4096 on p=4 node(s)...
+  [run 1] p=4 N=4096 checksum=1016.717055 total=1.399202 compute=0.477976
+  [run 2] p=4 N=4096 checksum=1016.717055 total=1.405650 compute=0.483612
+  [run 3] p=4 N=4096 checksum=1016.717055 total=1.395464 compute=0.474144
+[14:10:50] Running pi on p=1 node(s)...
+  [run 1] p=1 N=200000000 pi=3.141592653590 time=17.159997
+  [run 2] p=1 N=200000000 pi=3.141592653590 time=17.052608
+  [run 3] p=1 N=200000000 pi=3.141592653590 time=17.035903
+[14:11:42] Running pi on p=2 node(s)...
+  [run 1] p=2 N=200000000 pi=3.141592653589 time=8.525311
+  [run 2] p=2 N=200000000 pi=3.141592653589 time=8.526207
+  [run 3] p=2 N=200000000 pi=3.141592653589 time=8.527587
+[14:12:10] Running pi on p=3 node(s)...
+  [run 1] p=3 N=200000000 pi=3.141592653590 time=5.809161
+  [run 2] p=3 N=200000000 pi=3.141592653590 time=5.695218
+  [run 3] p=3 N=200000000 pi=3.141592653590 time=5.706812
+[14:12:30] Running pi on p=4 node(s)...
+  [run 1] p=4 N=200000000 pi=3.141592653590 time=4.332821
+  [run 2] p=4 N=200000000 pi=3.141592653590 time=4.327689
+  [run 3] p=4 N=200000000 pi=3.141592653590 time=4.281654
+[14:12:46] Running sim on p=1 node(s)...
+  [run 1] np=1 samples=40000000 prob=0.728772 time=9.786263
+  [run 2] np=1 samples=40000000 prob=0.728772 time=9.779084
+  [run 3] np=1 samples=40000000 prob=0.728772 time=9.770436
+[14:13:16] Running sim on p=2 node(s)...
+  [run 1] np=2 samples=40000000 prob=0.728810 time=5.023629
+  [run 2] np=2 samples=40000000 prob=0.728810 time=4.985953
+  [run 3] np=2 samples=40000000 prob=0.728810 time=4.976846
+[14:13:34] Running sim on p=3 node(s)...
+  [run 1] np=3 samples=40000000 prob=0.728753 time=3.323275
+  [run 2] np=3 samples=40000000 prob=0.728753 time=3.329045
+  [run 3] np=3 samples=40000000 prob=0.728753 time=3.336735
+[14:13:47] Running sim on p=4 node(s)...
+  [run 1] np=4 samples=40000000 prob=0.728804 time=2.511179
+  [run 2] np=4 samples=40000000 prob=0.728804 time=2.505283
+  [run 3] np=4 samples=40000000 prob=0.728804 time=2.514036
+DONE! Da luu ket qua o /shared/bench_results/results.csv va /shared/bench_results/medians.csv
