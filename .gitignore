@@ -1,0 +1,7 @@
+
+# CloudShell / Lab artifacts
+*.pem
+*.ppk
+venv-plot/
+__pycache__/
+*.pyc

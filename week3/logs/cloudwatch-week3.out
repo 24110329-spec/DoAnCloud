@@ -1,0 +1,6 @@
+Found instances (4): i-0651c2cec678c1bf2 i-0c06a1f46ed159e00 i-093e099a49fc28224 i-05a767d0d0f4518a0
+Note: Detailed monitoring (ec2:MonitorInstances) is blocked by Learner Lab policy; using Basic Monitoring.
+{
+    "DashboardValidationMessages": []
+}
+Dashboard HPC-MPI updated for account <ACCOUNT_ID>.

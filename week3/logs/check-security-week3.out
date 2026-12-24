@@ -1,0 +1,86 @@
+=== EC2 Instances (Project=HPC-MPI-Cluster) ===
+-------------------------------------------------------------------
+|                        DescribeInstances                        |
++-----------------------------------------------------------------+
+|  i-0651c2cec678c1bf2                                            |
+|  running                                                        |
+|  us-east-1a                                                     |
+|  arn:aws:iam::<ACCOUNT_ID>:instance-profile/LabInstanceProfile  |
+|  hpc-node-sg                                                    |
+|  i-0c06a1f46ed159e00                                            |
+|  running                                                        |
+|  us-east-1a                                                     |
+|  arn:aws:iam::<ACCOUNT_ID>:instance-profile/LabInstanceProfile  |
+|  hpc-node-sg                                                    |
+|  i-093e099a49fc28224                                            |
+|  running                                                        |
+|  us-east-1a                                                     |
+|  arn:aws:iam::<ACCOUNT_ID>:instance-profile/LabInstanceProfile  |
+|  hpc-node-sg                                                    |
+|  i-05a767d0d0f4518a0                                            |
+|  running                                                        |
+|  us-east-1a                                                     |
+|  arn:aws:iam::<ACCOUNT_ID>:instance-profile/LabInstanceProfile  |
+|  hpc-node-sg                                                    |
++-----------------------------------------------------------------+
+=== Security Groups (hpc-node-sg, hpc-efs-sg) ===
+--- hpc-node-sg ---
+[
+    [
+        "sg-095f924e49449806a",
+        "hpc-node-sg",
+        [
+            {
+                "IpProtocol": "-1",
+                "UserIdGroupPairs": [
+                    {
+                        "UserId": "<ACCOUNT_ID>",
+                        "GroupId": "sg-095f924e49449806a"
+                    }
+                ],
+                "IpRanges": [],
+                "Ipv6Ranges": [],
+                "PrefixListIds": []
+            },
+            {
+                "IpProtocol": "tcp",
+                "FromPort": 22,
+                "ToPort": 22,
+                "UserIdGroupPairs": [],
+                "IpRanges": [
+                    {
+                        "CidrIp": "<REDACTED_IP>/32"
+                    },
+                    {
+                        "CidrIp": "<REDACTED_IP>/29"
+                    }
+                ],
+                "Ipv6Ranges": [],
+                "PrefixListIds": []
+            }
+        ]
+    ]
+]
+--- hpc-efs-sg ---
+[
+    [
+        "sg-0e1fe0ce32d3894f8",
+        "hpc-efs-sg",
+        [
+            {
+                "IpProtocol": "tcp",
+                "FromPort": 2049,
+                "ToPort": 2049,
+                "UserIdGroupPairs": [
+                    {
+                        "UserId": "<ACCOUNT_ID>",
+                        "GroupId": "sg-095f924e49449806a"
+                    }
+                ],
+                "IpRanges": [],
+                "Ipv6Ranges": [],
+                "PrefixListIds": []
+            }
+        ]
+    ]
+]
