@@ -5,7 +5,7 @@
 - **Giảng viên hướng dẫn (GVHD):** ThS. Huỳnh Xuân Phụng
 - **Nhóm chuyên đề:** Networking & Compute
 - **Sinh viên thực hiện:** Trần Thanh Thảo — MSSV: `24110329` *(Nhóm 1 thành viên; MSSV `24110338` đã bị từ chối trên hệ thống quản lý đề tài)*
-- **Video Demo (≤ 10 phút):** `[CẬP NHẬT LINK VIDEO DEMO TẠI ĐÂY]`
+- **Video Demo (≤ 10 phút):** https://drive.google.com/drive/folders/1EmjlIB3nZjgiMGPyt3SjIoGGK0HpS0Za
 
 ---
 

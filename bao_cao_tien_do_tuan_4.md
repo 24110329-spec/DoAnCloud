@@ -34,7 +34,7 @@
 | --- | :---: | --- |
 | 1. Kiểm thử tổng thể E2E & đo EFS | Hoàn thành | Khởi động lại 4 EC2 `c5.large` (`us-east-1a`), `/shared` mount ổn định; chạy `pi_mpi.py` 4 node đạt `3.141592653590` trong `4.346936s` (khớp Tuần 3 `4.327689s`); đo băng thông EFS (`dd conv=fdatasync`) đạt `109–113 MB/s` ghi và `192 MB/s` đọc (512 MiB). |
 | 2. Kiểm chứng CloudWatch Alarms thực tế | Hoàn thành | Ghi nhận thực tế 3 alarm `hpc-idle-stop-*` của worker chuyển `In alarm` lúc `2026-12-31 13:... UTC` và tự động dừng instance khi rảnh quá 15 phút; sau khi start lại, cả 4 node chạy thông suốt `pi` (`18.11s` → `4.54s`, ~3.99x) và `sim` (`2.72s`). |
-| 3. Quay Video Demo (≤ 10 phút) | Hoàn thành | Hoàn tất quay video demo đầy đủ kiến trúc, AWS Console, chạy MPI 1–4 node, CloudWatch và thao tác dừng cụm. Link video: `[CẬP NHẬT LINK VIDEO DEMO TẠI ĐÂY]` |
+| 3. Quay Video Demo (≤ 10 phút) | Hoàn thành | Hoàn tất quay video demo đầy đủ kiến trúc, AWS Console, chạy MPI 1–4 node, CloudWatch và thao tác dừng cụm. Link video: https://drive.google.com/drive/folders/1EmjlIB3nZjgiMGPyt3SjIoGGK0HpS0Za |
 | 4. Dừng tài nguyên & Chụp số dư cuối đợt | Hoàn thành | Chuyển cả 4 EC2 sang `Stopped` ngay sau khi quay demo; chụp ảnh số dư cuối đợt **`Used $6.5 of $50`**. |
 | 5. Tài liệu tổng kết & GitHub | Hoàn thành | Tạo `README.md`, `bao_cao_tong_ket_phase1.md` (đủ Phase 2/3 & Amdahl/Gustafson), `bao_cao_tien_do_tuan_4.md` và 5 ảnh minh chứng tại `evidence/week4/`. |
 
